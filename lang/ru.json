@@ -1,0 +1,5 @@
+{
+    "validation.min.string": "Минимум :min символов",
+    "validation.required": "Обязательно",
+    "validation.email": "Неверный email"
+}
