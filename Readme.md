@@ -22,11 +22,6 @@
 - Bootstrap 5
 - Blade
 
-## Доступ к админке
-
-login:admin@mail.ru
-pass:admin123
-
 ## Структура базы данных
 
 - **users** — пользователи
